@@ -1,0 +1,89 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - createfoundation",
+        "order": 0
+      },
+      "projectName": "createfoundation",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dcreatefoundation%%C:\\Users\\Olek\\Downloads\\Create-Foundation\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - createfoundation",
+        "order": 1
+      },
+      "projectName": "createfoundation",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dcreatefoundation%%C:\\Users\\Olek\\Downloads\\Create-Foundation\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - createfoundation",
+        "order": 2
+      },
+      "projectName": "createfoundation",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dcreatefoundation%%C:\\Users\\Olek\\Downloads\\Create-Foundation\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - createfoundation",
+        "order": 3
+      },
+      "projectName": "createfoundation",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\Olek\\Downloads\\Create-Foundation\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dcreatefoundation%%C:\\Users\\Olek\\Downloads\\Create-Foundation\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

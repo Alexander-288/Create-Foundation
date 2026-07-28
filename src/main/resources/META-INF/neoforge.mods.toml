@@ -1,0 +1,66 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="MIT"
+issueTrackerURL="https://github.com/dryland/createfoundation/issues"
+
+[[mods]]
+    modId="${mod_id}"
+    version="${mod_version}"
+    displayName="${mod_name}"
+    description='''${mod_description}'''
+    logoFile="createfoundation.png"
+    authors="${mod_authors}"
+
+[[mixins]]
+    config="createfoundation.mixins.json"
+
+[[dependencies.createfoundation]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.createfoundation]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.createfoundation]]
+    modId="create"
+    type="required"
+    versionRange="${create_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+
+# --- Optional addon integrations ---
+
+[[dependencies.createfoundation]]
+    modId="create_ratatouille"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createfoundation]]
+    modId="aeronautics"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createfoundation]]
+    modId="computercraft"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createfoundation]]
+    modId="numismatics"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"

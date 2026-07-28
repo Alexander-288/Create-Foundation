@@ -1,0 +1,9 @@
+{
+  "itemGroup.createfoundation.main": "Create: Foundation",
+
+  "createfoundation.clutch.mode": "Clutch Mode",
+  "createfoundation.clutch.mode.normal": "Normal",
+  "createfoundation.clutch.mode.normal.description": "Default behaviour. Powered: blocks rotation. Unpowered: passes rotation.",
+  "createfoundation.clutch.mode.inverted": "Inverted",
+  "createfoundation.clutch.mode.inverted.description": "Reversed behaviour. Powered: passes rotation. Unpowered: blocks rotation."
+}
